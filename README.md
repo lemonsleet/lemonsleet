@@ -1,16 +1,18 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**lemonsleet/lemonsleet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# lemonsleet
 
-Here are some ideas to get you started:
+sour · cold · falling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[lemonsleet.com](https://lemonsleet.com) · [work@lemonsleet.com](mailto:work@lemonsleet.com)
+
+</div>
+
+---
+
+- [**minusic**](https://github.com/lemonsleet/minusic) — 离线本地音乐播放器，Flutter 跨平台
+- [**collector-app**](https://github.com/lemonsleet/collector-app) — 个人互联网收藏管理器
+- [**dsh-selection-assistant**](https://github.com/lemonsleet/dsh-selection-assistant) — 划词引用与追问助手
+- [**nbook-git**](https://github.com/lemonsleet/nbook-git) — NeuroBook Git 集成插件
+
+<sub>Vue · React · TypeScript · Next.js · Flutter</sub>
